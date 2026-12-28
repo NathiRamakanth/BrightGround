@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darkness After Sunset — Aftersunset (BrightGround) | Team 12, KGRCET</title>
+  <meta name="description" content="Design Thinking and Sustainable Development project report by Team 12 (CSM-A, KG Reddy College of Engineering & Technology): Aftersunset (BrightGround) community lighting desk and solar readiness pilot.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="mobile-bar">
+    <span class="mobile-brand">Darkness After Sunset</span>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="sidebar">Index</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Document sections">
+      <div class="sidebar-inner">
+        <div class="sidebar-meta">
+          <p class="mono-label">KGRCET · CIST</p>
+          <p class="sidebar-title">Darkness After Sunset</p>
+          <p class="sidebar-sub">KG25AEN110 · Team 12 · CSM-A</p>
+        </div>
+
+        <nav class="toc" id="toc">
+          <a href="#overview"><span class="toc-num">00</span> Overview</a>
+          <a href="#sdg"><span class="toc-num">01</span> Theme &amp; SDGs</a>
+          <a href="#context"><span class="toc-num">02</span> Community Context</a>
+          <a href="#place"><span class="toc-num">03</span> PLACE Framework</a>
+          <a href="#users"><span class="toc-num">04</span> End-User Analysis</a>
+          <a href="#requirements"><span class="toc-num">05</span> Criteria &amp; Constraints</a>
+          <a href="#research"><span class="toc-num">06</span> Background Research</a>
+          <a href="#ideation"><span class="toc-num">07</span> Ideation &amp; Solution</a>
+          <a href="#conclusion"><span class="toc-num">08</span> Conclusion &amp; Scope</a>
+          <a href="#team"><span class="toc-num">09</span> Team 12 (HD)</a>
+          <a href="#video"><span class="toc-num">10</span> Project Video</a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <a class="ext-link" href="https://brightground.bairaboinalokeshkumaryadav.workers.dev/" target="_blank" rel="noopener noreferrer">Live Prototype &nearr;</a>
+          <a class="ext-link" href="https://brightground.bairaboinalokeshkumaryadav.workers.dev/officers" target="_blank" rel="noopener noreferrer">Officer Portal &nearr;</a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <!-- 00 OVERVIEW -->
+      <section id="overview" class="hero">
+        <p class="eyebrow">Design Thinking and Sustainable Development &middot; Course Code KG25AEN110 &middot; Academic Year 2026&ndash;27</p>
+        <h1>Darkness After Sunset &mdash; Aftersunset (BrightGround)</h1>
+        <p class="lead">
+          A community-powered evening lighting desk and solar readiness pilot designed to make local playgrounds and parks safe, visible, and usable after 5:30 PM.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn-primary" href="https://brightground.bairaboinalokeshkumaryadav.workers.dev/" target="_blank" rel="noopener noreferrer">Open Live Prototype &nearr;</a>
+          <a class="btn-secondary" href="#team">Team 12 &amp; Video &darr;</a>
+        </div>
+
+        <dl class="meta-grid">
+          <div>
+            <dt>Institution</dt>
+            <dd>KG Reddy College of Engineering &amp; Technology (Autonomous, Affiliated to JNTUH, Chilkur, Moinabad, R.R. Dist &ndash; 501504)</dd>
+          </div>
+          <div>
+            <dt>Centre &amp; Programme</dt>
+            <dd>Centre for Innovation &amp; Social Transformation (CIST) &middot; I Year&ndash;I Semester / Social Innovation Sem 1&ndash;2</dd>
+          </div>
+          <div>
+            <dt>Team &amp; Section</dt>
+            <dd>Team 12 &middot; Class CSM-A (B Abhiram, Charan Teja, Surya Teja, B Lokesh Kumar Yadav)</dd>
+          </div>
+          <div>
+            <dt>Design Process</dt>
+            <dd>Human-Centered Design (HCD): Empathy &rarr; Define &rarr; Ideate &rarr; Prototype &rarr; Test</dd>
+          </div>
+        </dl>
+
+        <div class="kpi-strip" aria-label="Key project figures">
+          <div class="kpi">
+            <span class="kpi-val">5:30 PM</span>
+            <span class="kpi-label">Park turns completely dark</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-val">37</span>
+            <span class="kpi-label">Reports logged (30 open, 7 fixed)</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-val">~30 sec</span>
+            <span class="kpi-label">Anonymous report submission</span>
+          </div>
+          <div class="kpi">
+            <span class="kpi-val">0</span>
+            <span class="kpi-label">Personal fields collected</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 THEME & SDG ALIGNMENT -->
+      <section id="sdg" class="doc-section">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <h2>Selected Theme &amp; UN SDG Alignment</h2>
+        </div>
+
+        <p class="section-intro">
+          <strong>Selected Theme:</strong> Safe and Healthy Public Places (Evening Park and Playground Lighting) &mdash; Sports / Darkness After Sunset.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Goal</th>
+                <th>Title</th>
+                <th>Project Alignment</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono">SDG 3</td>
+                <td><strong>Good Health and Well-Being</strong></td>
+                <td>Working evening lights let working adults, students, and families walk, run, and play after work or college to stay fit.</td>
+              </tr>
+              <tr>
+                <td class="mono">SDG 5</td>
+                <td><strong>Gender Equality</strong></td>
+                <td>Bright, evenly lit grounds remove dark corners so girls and women feel safe visiting and staying in public parks after sunset.</td>
+              </tr>
+              <tr>
+                <td class="mono">SDG 7</td>
+                <td><strong>Affordable and Clean Energy</strong></td>
+                <td>The pilot plan tests weather-safe, dusk-to-dawn solar LED floodlights to cut electricity bills and keep grounds lit during power cuts.</td>
+              </tr>
+              <tr>
+                <td class="mono">SDG 11</td>
+                <td><strong>Sustainable Cities and Communities</strong></td>
+                <td>Open anonymous reporting and public repair tracking help residents and local officers care for shared neighborhood infrastructure.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 02 COMMUNITY CONTEXT -->
+      <section id="context" class="doc-section">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <h2>Community Context &amp; Problem Statement</h2>
+        </div>
+
+        <p>
+          Our study focuses on a local community playground and park used by families, working adults, college students, women, and children. In the morning (<span class="mono">6:00 AM &ndash; 9:00 AM</span>) and on weekend afternoons, the park is busy and easy to use.
+        </p>
+        <p>
+          After sunset (<span class="mono">5:30 PM &ndash; 6:00 PM</span>), the playground turns completely dark because streetlights are broken and there are no working floodlights. This is the exact window when engineering students return home (<span class="mono">~6:00 PM</span>) and working parents get free time (<span class="mono">6:30 &ndash; 7:00 PM</span>).
+        </p>
+
+        <h3>Problems Explored Within the Assigned Theme</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Problem Observed</th>
+                <th>Affected Users</th>
+                <th>Evidence &amp; Reason for Prioritizing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Broken streetlights and no working floodlights after 5:30 PM</td>
+                <td>Working adults, college students, girls, women, and kids</td>
+                <td>Most people only get free time after 6:00 PM. Darkness stops daily exercise and makes the ground feel unsafe.</td>
+              </tr>
+              <tr>
+                <td>No easy way for residents to report dark spots or track repairs</td>
+                <td>Local residents and park visitors</td>
+                <td>People do not know where to complain or whether a broken light is being fixed, so lights stay broken for weeks.</td>
+              </tr>
+              <tr>
+                <td>Kids stop playing early and go home to use mobile phones</td>
+                <td>Local children and parents</td>
+                <td>Once children cannot see the ball around 5:30 PM, they pack up early and lose healthy outdoor playtime.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <blockquote class="statement">
+          <p class="mono-label">Selected Problem Statement</p>
+          <p>
+            Working adults, college students, girls, women, and children in our area need a working evening lighting and issue-tracking system so they can use the local playground safely after 5:30 PM.
+          </p>
+          <p class="statement-note">
+            Chosen because it affects almost every neighborhood group on weekdays: adults and students miss daily exercise and feel tired or stressed, girls and women avoid the park after 5:30 PM for safety, and children return indoors to screens.
+          </p>
+        </blockquote>
+      </section>
+
+      <!-- 03 PLACE FRAMEWORK -->
+      <section id="place" class="doc-section">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <h2>PLACE Framework: Community Context</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Dimension</th>
+                <th>Guiding Questions</th>
+                <th>Observations &amp; Field Evidence</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong class="mono">P</strong> &mdash; People</td>
+                <td>Who lives, works, or uses the place? Who is affected?</td>
+                <td>Working parents (free at 6:30&ndash;7:00 PM), college and engineering students (home at 6:00 PM), girls, women, and kids are affected. Morning walkers (6:00&ndash;9:00 AM) and weekend daytime players are not affected.</td>
+              </tr>
+              <tr>
+                <td><strong class="mono">L</strong> &mdash; Location</td>
+                <td>Where does the problem occur? Describe the setting and infrastructure.</td>
+                <td>Local community playground and park. Streetlights around the ground are broken, and there are no working floodlights.</td>
+              </tr>
+              <tr>
+                <td><strong class="mono">A</strong> &mdash; Activities</td>
+                <td>What activities, routines, and practices take place?</td>
+                <td>Morning walking, weekend daytime games, and children playing ball in the late afternoon. Evening exercise stops once the sun sets.</td>
+              </tr>
+              <tr>
+                <td><strong class="mono">C</strong> &mdash; Challenges</td>
+                <td>What difficulties, unmet needs, or barriers are observed?</td>
+                <td>Total darkness starts around 5:30 to 6:00 PM. People miss weekday exercise, women feel unsafe, kids leave early, and there is no clear repair tracking.</td>
+              </tr>
+              <tr>
+                <td><strong class="mono">E</strong> &mdash; Environment</td>
+                <td>What physical, social, and environmental conditions influence the problem?</td>
+                <td>After sunset, dark corners and unlit paths create an unsafe feeling. Outdoor lights also need to handle rain, heat, and daily use.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Key Insights from the PLACE Framework</h3>
+        <ol class="numbered-list">
+          <li>The playground is only usable in daylight; by 5:30 to 6:00 PM it becomes too dark for walking or playing.</li>
+          <li>The people who need evening exercise most &mdash; working adults and college students &mdash; arrive right when the park goes dark.</li>
+          <li>Darkness creates a strong safety barrier for girls and women, and pushes children back indoors to mobile screens.</li>
+        </ol>
+      </section>
+
+      <!-- 04 END-USER ANALYSIS -->
+      <section id="users" class="doc-section">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <h2>Analysis of End-Users &amp; Field Evidence</h2>
+        </div>
+
+        <dl class="detail-list">
+          <div>
+            <dt>Primary End Users</dt>
+            <dd>Working parents and adults (free around 6:30&ndash;7:00 PM), college and engineering students (home around 6:00 PM after classes and bus travel), girls and women residents, and local children.</dd>
+          </div>
+          <div>
+            <dt>Core User Problem</dt>
+            <dd>Broken streetlights and no working floodlights leave the playground completely dark around 5:30 to 6:00 PM, cutting off weekday evening use.</dd>
+          </div>
+          <div>
+            <dt>Why It Matters</dt>
+            <dd>Working adults and students miss daily exercise and feel tired, stiff, and stressed; almost no girls or women stay after 5:30 PM because dark grounds feel unsafe; kids pack up early and sit on phones at home.</dd>
+          </div>
+          <div>
+            <dt>Other Stakeholders</dt>
+            <dd>Local municipal officers, park caretakers, maintenance electricians, neighborhood families, and morning walkers.</dd>
+          </div>
+          <div>
+            <dt>User Interaction &amp; Evidence</dt>
+            <dd>
+              We observed the playground across different times of day and spoke with visitors. Morning walkers (6:00&ndash;9:00 AM) and weekend daytime players reported no issues, while weekday evening visitors confirmed broken lights force everyone to leave by 6:00 PM. Through our live Aftersunset portal, <strong>37 community lighting reports</strong> were documented in the report (<strong>30 open, 7 fixed</strong> &mdash; growing to <strong>33 open, 7 fixed</strong> in the December 28 live walkthrough), covering broken streetlights, missing floodlights, flickering lights, and unsafe dark corners.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- 05 CRITERIA & CONSTRAINTS -->
+      <section id="requirements" class="doc-section">
+        <div class="section-head">
+          <span class="section-num">05</span>
+          <h2>Problem Scoping: Design Requirements</h2>
+        </div>
+
+        <div class="two-col-text">
+          <div>
+            <h3>What Users Need (Criteria)</h3>
+            <p>
+              Bright, reliable evening lighting after 5:30 PM for walking, exercise, and play, paired with a private way to report dark spots in under a minute and see when repairs are finished.
+            </p>
+          </div>
+          <div>
+            <h3>Design Restrictions (Constraints)</h3>
+            <p>
+              Low setup and running cost for a local public park, low electricity usage, weather-safe outdoor build for rain and heat, safe pole height and wiring around kids, and zero personal data collected on public reports.
+            </p>
+          </div>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Design requirements tables">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="criteria">Criteria (5)</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="constraints">Constraints (5)</button>
+        </div>
+
+        <div class="tab-panel active" id="panel-criteria" role="tabpanel">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Criterion</th>
+                  <th>Design Metric</th>
+                  <th>Unit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">01</td>
+                  <td>Working evening light after sunset</td>
+                  <td>Hours lit after 5:30 PM</td>
+                  <td class="mono">Hours</td>
+                </tr>
+                <tr>
+                  <td class="mono">02</td>
+                  <td>Clear view for play</td>
+                  <td>Brightness on the ground</td>
+                  <td class="mono">Lux</td>
+                </tr>
+                <tr>
+                  <td class="mono">03</td>
+                  <td>Safe space for women</td>
+                  <td>Park area covered by light</td>
+                  <td class="mono">Percent (%)</td>
+                </tr>
+                <tr>
+                  <td class="mono">04</td>
+                  <td>Fast, easy problem reporting</td>
+                  <td>Time to submit a report</td>
+                  <td class="mono">Seconds (~30 sec)</td>
+                </tr>
+                <tr>
+                  <td class="mono">05</td>
+                  <td>Easy daily use</td>
+                  <td>Auto on and off at sunset</td>
+                  <td class="mono">Yes / No</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-constraints" role="tabpanel">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Constraint</th>
+                  <th>Design Metric</th>
+                  <th>Unit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">01</td>
+                  <td>Low cost for the local park</td>
+                  <td>Setup and repair cost</td>
+                  <td class="mono">INR (Rupees)</td>
+                </tr>
+                <tr>
+                  <td class="mono">02</td>
+                  <td>Low electricity bill</td>
+                  <td>Daily power used</td>
+                  <td class="mono">Watts / kWh</td>
+                </tr>
+                <tr>
+                  <td class="mono">03</td>
+                  <td>Works in rain and heat</td>
+                  <td>Outdoor weather safety</td>
+                  <td class="mono">IP Rating</td>
+                </tr>
+                <tr>
+                  <td class="mono">04</td>
+                  <td>Safe for people and kids</td>
+                  <td>Pole height and wiring</td>
+                  <td class="mono">Meters</td>
+                </tr>
+                <tr>
+                  <td class="mono">05</td>
+                  <td>User privacy in reporting</td>
+                  <td>Personal fields collected</td>
+                  <td class="mono">0 (Anonymous)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 BACKGROUND RESEARCH -->
+      <section id="research" class="doc-section">
+        <div class="section-head">
+          <span class="section-num">06</span>
+          <h2>Background Research: Existing Methods</h2>
+        </div>
+
+        <p>
+          Before designing Aftersunset, we examined five common ways local parks and neighborhoods handle evening lighting and broken streetlights. Most rely on manual complaints, aging grid fixtures, or informal chats, leaving playgrounds dark for weeks.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Existing Method</th>
+                <th>Methodology</th>
+                <th>Limitations &amp; Disadvantages</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono">01</td>
+                <td><strong>Standard grid streetlights</strong></td>
+                <td>Wired to city power and turned on/off manually by a caretaker.</td>
+                <td>Often break, incur high electricity bills, and stay dark during power cuts.</td>
+              </tr>
+              <tr>
+                <td class="mono">02</td>
+                <td><strong>Paper or phone complaints to municipality</strong></td>
+                <td>Residents call or visit the local office to report a broken light.</td>
+                <td>Slow process, no public tracking, and residents receive no repair updates.</td>
+              </tr>
+              <tr>
+                <td class="mono">03</td>
+                <td><strong>Personal flashlights or phone torches</strong></td>
+                <td>Visitors carry small torches while walking in the evening.</td>
+                <td>Only lights a tiny spot; cannot play sports and still feels unsafe.</td>
+              </tr>
+              <tr>
+                <td class="mono">04</td>
+                <td><strong>Basic standalone solar lamps</strong></td>
+                <td>Small solar lights placed on poles with no monitoring.</td>
+                <td>Batteries wear out quickly and nobody notices when a lamp stops working.</td>
+              </tr>
+              <tr>
+                <td class="mono">05</td>
+                <td><strong>Neighborhood WhatsApp groups</strong></td>
+                <td>Neighbors post messages about dark spots in chat groups.</td>
+                <td>Messages get lost quickly; no officer portal or structured repair status.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 07 IDEATION & FINAL SOLUTION -->
+      <section id="ideation" class="doc-section">
+        <div class="section-head">
+          <span class="section-num">07</span>
+          <h2>Ideation &amp; Final Proposed Solution</h2>
+        </div>
+
+        <h3>Concepts Drafted</h3>
+        <div class="idea-list">
+          <article class="idea-item">
+            <span class="mono">Idea 01</span>
+            <div>
+              <h4>Solar LED Floodlights with Automatic Dusk-to-Dawn Sensor</h4>
+              <p>Install weather-safe solar LED floodlights around the playground that turn on automatically at 5:30 PM, saving electricity and working even during power cuts.</p>
+            </div>
+          </article>
+          <article class="idea-item">
+            <span class="mono">Idea 02</span>
+            <div>
+              <h4>Anonymous Community Lighting Web Desk (Aftersunset / BrightGround)</h4>
+              <p>A lightweight web app where anyone can report a broken streetlight, missing floodlight, flickering light, or dark corner in 30 seconds without giving their name or phone number, and track repairs publicly.</p>
+            </div>
+          </article>
+          <article class="idea-item">
+            <span class="mono">Idea 03</span>
+            <div>
+              <h4>Evening Community Walking Groups</h4>
+              <p>Help neighbors coordinate group walks and evening games together so residents feel more connected and confident visiting the park.</p>
+            </div>
+          </article>
+          <article class="idea-item selected">
+            <span class="mono">Idea 04 &middot; Selected</span>
+            <div>
+              <h4>Combined Community Lighting Desk + Solar Readiness Pilot</h4>
+              <p>Combines the Aftersunset community reporting and public repair tracker with a secure officer portal and a step-by-step solar lighting pilot plan, backing physical repairs and clean energy upgrades with real resident data.</p>
+            </div>
+          </article>
+        </div>
+
+        <h3>Justification &amp; Physical Layout Plan</h3>
+        <p>
+          Fixing broken park lights requires both reliable hardware and clear accountability. Lights stay broken when there is no open record of what is dark or whether it was repaired. Aftersunset is free to use, takes ~30 seconds per report, collects zero personal details, lets officers manage repairs at <span class="mono">/officers</span>, and builds verifiable evidence for clean solar upgrades. Physically, the planned park layout places evenly spaced, weather-safe solar LED poles along the main walking path and playground boundary to eliminate dark corners after 5:30 PM.
+        </p>
+
+        <h3>Six Functional Modules of Aftersunset (BrightGround)</h3>
+        <div class="module-grid">
+          <div class="module">
+            <span class="mono">01</span>
+            <h4>Park Status View</h4>
+            <p>Shows local time, evening lighting status, and verified park zones once surveyed boundary data is connected.</p>
+          </div>
+          <div class="module">
+            <span class="mono">02</span>
+            <h4>Anonymous 30-Second Reporting</h4>
+            <p>Residents pick an issue type (<em>Broken streetlight</em>, <em>No floodlight</em>, <em>Flickering light</em>, <em>Unsafe dark corner</em>, or <em>Other lighting issue</em>), add an optional note, and optionally share approximate coordinates via <em>Use my location</em>. Stored in Cloudflare D1 with zero personal fields.</p>
+          </div>
+          <div class="module">
+            <span class="mono">03</span>
+            <h4>Public Repair Tracker</h4>
+            <p>Displays open and fixed reports transparently across five statuses (<span class="mono">Reported</span>, <span class="mono">Assigned</span>, <span class="mono">Fixed</span>, <span class="mono">Verified</span>, <span class="mono">Resident Confirmed</span>) with <strong>Export CSV</strong> and <strong>Print / PDF</strong> options.</p>
+          </div>
+          <div class="module">
+            <span class="mono">04</span>
+            <h4>Secure Officer Portal</h4>
+            <p>Authorized municipal officers sign in at <span class="mono">/officers</span> to view exact locations and private notes and update each report's repair status.</p>
+          </div>
+          <div class="module">
+            <span class="mono">05</span>
+            <h4>Evening Community &amp; Safety</h4>
+            <p>Encourages neighbors to coordinate walks or games and surfaces the India emergency number (<span class="mono">112</span>) for urgent help.</p>
+          </div>
+          <div class="module">
+            <span class="mono">06</span>
+            <h4>Solar Readiness Pilot Plan</h4>
+            <p>Follows three steps: verify the park site, connect trusted solar lighting hardware, and publish real measured results.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 08 CONCLUSION & FUTURE SCOPE -->
+      <section id="conclusion" class="doc-section">
+        <div class="section-head">
+          <span class="section-num">08</span>
+          <h2>Conclusion &amp; Future Scope</h2>
+        </div>
+
+        <p>
+          <strong>Conclusion:</strong> Darkness after 5:30 PM stops working adults, college students, women, and children from enjoying their local playground on weekdays. Our Aftersunset (BrightGround) community lighting desk makes dark spots visible, tracks repairs openly, and helps neighbors and local officers work together for safer, healthier evenings.
+        </p>
+
+        <h3>Next Phase &amp; Future Scope</h3>
+        <ol class="numbered-list">
+          <li>Map verified park boundaries and lighting zones directly onto the live interactive map.</li>
+          <li>Install and test weather-safe solar LED floodlights with live energy readings published openly.</li>
+          <li>Expand the Aftersunset platform to nearby playgrounds and community parks across the locality.</li>
+        </ol>
+      </section>
+
+      <!-- 09 TEAM 12 HD PHOTOS -->
+      <section id="team" class="doc-section">
+        <div class="section-head">
+          <span class="section-num">09</span>
+          <h2>Team 12 &mdash; HD Photographs</h2>
+        </div>
+
+        <p class="section-intro">
+          Class CSM-A &middot; KG Reddy College of Engineering &amp; Technology. Select any photograph to view full resolution.
+        </p>
+
+        <div class="gallery-grid">
+          <figure class="member-card">
+            <button type="button" class="photo-btn" data-src="assets/B_Abhiram_HD.jpg" data-caption="B Abhiram — Roll No: 26QM1A6633 · Theme, HCD Process &amp; Empathy">
+              <img src="assets/B_Abhiram_HD.jpg" alt="B Abhiram (26QM1A6633)" loading="lazy">
+            </button>
+            <figcaption>
+              <strong>B Abhiram</strong>
+              <span class="mono">26QM1A6633</span>
+              <span class="role">Problem Scoping &amp; Empathy</span>
+            </figcaption>
+          </figure>
+
+          <figure class="member-card">
+            <button type="button" class="photo-btn" data-src="assets/Charan_Teja_HD.jpg" data-caption="Charan Teja — Roll No: 26QM1A6658 · Define Phase (What, Who, Why)">
+              <img src="assets/Charan_Teja_HD.jpg" alt="Charan Teja (26QM1A6658)" loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Charan Teja</strong>
+              <span class="mono">26QM1A6658</span>
+              <span class="role">Define Phase &amp; User Analysis</span>
+            </figcaption>
+          </figure>
+
+          <figure class="member-card">
+            <button type="button" class="photo-btn" data-src="assets/Surya_Teja_HD.jpg" data-caption="Surya Teja — Roll No: 26QM1A6664 · Ideation &amp; Finalized Concept">
+              <img src="assets/Surya_Teja_HD.jpg" alt="Surya Teja (26QM1A6664)" loading="lazy">
+            </button>
+            <figcaption>
+              <strong>Surya Teja</strong>
+              <span class="mono">26QM1A6664</span>
+              <span class="role">Ideation &amp; System Design</span>
+            </figcaption>
+          </figure>
+
+          <figure class="member-card">
+            <button type="button" class="photo-btn" data-src="assets/B_Lokesh_Kumar_Yadav_HD.jpg" data-caption="B Lokesh Kumar Yadav — Roll No: 26QM1A6617 · Live Prototype &amp; Cloudflare D1">
+              <img src="assets/B_Lokesh_Kumar_Yadav_HD.jpg" alt="B Lokesh Kumar Yadav (26QM1A6617)" loading="lazy">
+            </button>
+            <figcaption>
+              <strong>B Lokesh Kumar Yadav</strong>
+              <span class="mono">26QM1A6617</span>
+              <span class="role">Web Prototype &amp; Demo</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 10 PROJECT VIDEO -->
+      <section id="video" class="doc-section">
+        <div class="section-head">
+          <span class="section-num">10</span>
+          <h2>Project Walkthrough Video</h2>
+        </div>
+
+        <p class="section-intro">
+          Full Team 12 presentation and live Aftersunset (BrightGround) portal walkthrough (<span class="mono">03:35</span>).
+        </p>
+
+        <div class="video-shell">
+          <div class="video-stage" id="videoStage">
+            <video id="projectVideo" controls playsinline preload="metadata">
+              <source src="assets/Video_Project_1_HD.mp4" type="video/mp4">
+              Your browser does not support HTML5 video playback.
+            </video>
+            <div class="video-embed" id="videoEmbed" hidden></div>
+          </div>
+
+          <div class="video-fallback" id="videoFallback" hidden>
+            <p>
+              <strong>Video file not yet placed at <span class="mono">assets/Video_Project_1_HD.mp4</span>.</strong>
+              Add your MP4 to the <span class="mono">assets/</span> folder before pushing to GitHub Pages, or load/embed it below for instant preview.
+            </p>
+            <div class="fallback-controls">
+              <label class="btn-secondary file-label">
+                Load local MP4
+                <input type="file" id="localVideoInput" accept="video/mp4,video/*" hidden>
+              </label>
+              <form class="embed-form" id="embedForm">
+                <input type="url" id="embedUrlInput" placeholder="Paste YouTube or Google Drive video URL" aria-label="YouTube or Google Drive URL">
+                <button type="submit" class="btn-secondary">Embed</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="chapters" aria-label="Video speaker chapters">
+            <button type="button" class="chapter-btn" data-time="0">
+              <span class="mono">00:00</span>
+              <span><strong>B Abhiram</strong> &mdash; Theme (Sports / Darkness After Sunset), 5-Step HCD Process &amp; Empathy</span>
+            </button>
+            <button type="button" class="chapter-btn" data-time="59">
+              <span class="mono">00:59</span>
+              <span><strong>Charan Teja</strong> &mdash; Define Phase (What, Who, Why) &amp; Problem Framing</span>
+            </button>
+            <button type="button" class="chapter-btn" data-time="121">
+              <span class="mono">02:01</span>
+              <span><strong>Surya Teja</strong> &mdash; Finalized Idea (Aftersunset), 30-Sec Reporting &amp; Repair Tracker</span>
+            </button>
+            <button type="button" class="chapter-btn" data-time="166">
+              <span class="mono">02:46</span>
+              <span><strong>B Lokesh Kumar Yadav</strong> &mdash; Live Website Demo, Cloudflare D1, Officer Portal &amp; 112 Safety</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>Darkness After Sunset &mdash; Aftersunset (BrightGround) &middot; Team 12 (CSM-A) &middot; CIST, KG Reddy College of Engineering &amp; Technology &middot; 2026&ndash;27</p>
+        <p><a href="https://brightground.bairaboinalokeshkumaryadav.workers.dev/" target="_blank" rel="noopener noreferrer">brightground.bairaboinalokeshkumaryadav.workers.dev</a></p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Minimal HD Photo Lightbox -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Full resolution photograph">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photograph">Close &times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
