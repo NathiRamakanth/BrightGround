@@ -15,23 +15,12 @@ Static project website for **Team 12 (CSM-A)**, Centre for Innovation & Social T
     ├── B_Abhiram_HD.jpg
     ├── Charan_Teja_HD.jpg
     ├── Surya_Teja_HD.jpg
-    ├── B_Lokesh_Kumar_Yadav_HD.jpg
-    └── Video_Project_1_HD.mp4   <-- add your video here
+    └── B_Lokesh_Kumar_Yadav_HD.jpg
 ```
 
-## Adding the HD Video Before Deploying
+## Project Video
 
-GitHub Pages supports files up to **100 MB**. Copy your video to `assets/Video_Project_1_HD.mp4`, or upscale and optimize it for fast web streaming with `ffmpeg`:
-
-```bash
-ffmpeg -i "Video Project 1.mp4" \
-  -vf "scale=-2:1080:flags=lanczos,unsharp=5:5:0.8:3:3:0.4" \
-  -c:v libx264 -preset slow -crf 21 -pix_fmt yuv420p \
-  -c:a aac -b:a 160k -movflags +faststart \
-  assets/Video_Project_1_HD.mp4
-```
-
-Alternatively, upload the video to YouTube (Unlisted) or Google Drive and paste the link into the embed field at the bottom of the page.
+The walkthrough is embedded from YouTube: <https://youtu.be/2uKYfYZR_xs>. Use the speaker chapter buttons below the player to jump to each presentation section.
 
 ## Deploying to GitHub Pages (`gh-pages`)
 

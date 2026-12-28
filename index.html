@@ -635,27 +635,16 @@
 
         <div class="video-shell">
           <div class="video-stage" id="videoStage">
-            <video id="projectVideo" controls playsinline preload="metadata">
-              <source src="assets/Video_Project_1_HD.mp4" type="video/mp4">
-              Your browser does not support HTML5 video playback.
-            </video>
-            <div class="video-embed" id="videoEmbed" hidden></div>
-          </div>
-
-          <div class="video-fallback" id="videoFallback" hidden>
-            <p>
-              <strong>Video file not yet placed at <span class="mono">assets/Video_Project_1_HD.mp4</span>.</strong>
-              Add your MP4 to the <span class="mono">assets/</span> folder before pushing to GitHub Pages, or load/embed it below for instant preview.
-            </p>
-            <div class="fallback-controls">
-              <label class="btn-secondary file-label">
-                Load local MP4
-                <input type="file" id="localVideoInput" accept="video/mp4,video/*" hidden>
-              </label>
-              <form class="embed-form" id="embedForm">
-                <input type="url" id="embedUrlInput" placeholder="Paste YouTube or Google Drive video URL" aria-label="YouTube or Google Drive URL">
-                <button type="submit" class="btn-secondary">Embed</button>
-              </form>
+            <div class="video-embed">
+              <iframe
+                id="projectVideo"
+                data-video-id="2uKYfYZR_xs"
+                src="https://www.youtube.com/embed/2uKYfYZR_xs"
+                title="Team 12 Project Video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
             </div>
           </div>
 

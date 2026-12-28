@@ -104,40 +104,9 @@
     if (e.key === 'Escape' && lightbox && !lightbox.hidden) closeLightbox();
   });
 
-  // Video player fallback & speaker chapter navigation
+  // YouTube playback & speaker chapter navigation
   const video = document.getElementById('projectVideo');
-  const videoEmbed = document.getElementById('videoEmbed');
-  const videoFallback = document.getElementById('videoFallback');
-  const localVideoInput = document.getElementById('localVideoInput');
-  const embedForm = document.getElementById('embedForm');
-  const embedUrlInput = document.getElementById('embedUrlInput');
   const chapterBtns = Array.from(document.querySelectorAll('.chapter-btn'));
-
-  if (video && videoFallback) {
-    const source = video.querySelector('source');
-    if (source) {
-      source.addEventListener('error', function () {
-        videoFallback.hidden = false;
-      });
-    }
-    video.addEventListener('error', function () {
-      videoFallback.hidden = false;
-    });
-    video.addEventListener('loadedmetadata', function () {
-      videoFallback.hidden = true;
-    });
-
-    video.addEventListener('timeupdate', function () {
-      const t = video.currentTime;
-      let activeIdx = 0;
-      chapterBtns.forEach(function (btn, idx) {
-        if (t >= Number(btn.getAttribute('data-time'))) activeIdx = idx;
-      });
-      chapterBtns.forEach(function (btn, idx) {
-        btn.classList.toggle('active', idx === activeIdx);
-      });
-    });
-  }
 
   chapterBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -145,56 +114,9 @@
       chapterBtns.forEach(function (b) {
         b.classList.toggle('active', b === btn);
       });
-      if (video && !video.hidden) {
-        video.currentTime = sec;
-        video.play().catch(function () {});
+      if (video && video.dataset.videoId) {
+        video.src = 'https://www.youtube.com/embed/' + video.dataset.videoId + '?start=' + sec + '&autoplay=1';
       }
     });
   });
-
-  if (localVideoInput && video) {
-    localVideoInput.addEventListener('change', function (e) {
-      const file = e.target.files && e.target.files[0];
-      if (!file) return;
-      const url = URL.createObjectURL(file);
-      if (videoEmbed) {
-        videoEmbed.hidden = true;
-        videoEmbed.innerHTML = '';
-      }
-      video.hidden = false;
-      video.src = url;
-      video.load();
-      video.play().catch(function () {});
-      if (videoFallback) videoFallback.hidden = true;
-    });
-  }
-
-  function toEmbedUrl(raw) {
-    const url = raw.trim();
-    const ytMatch = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\/)([A-Za-z0-9_-]{6,})/);
-    if (ytMatch) return 'https://www.youtube.com/embed/' + ytMatch[1];
-    const gdMatch = url.match(/drive\.google\.com\/file\/d\/([^/]+)/);
-    if (gdMatch) return 'https://drive.google.com/file/d/' + gdMatch[1] + '/preview';
-    return null;
-  }
-
-  if (embedForm && embedUrlInput && videoEmbed && video) {
-    embedForm.addEventListener('submit', function (e) {
-      e.preventDefault();
-      const embedSrc = toEmbedUrl(embedUrlInput.value);
-      if (!embedSrc) {
-        embedUrlInput.setCustomValidity('Enter a valid YouTube or Google Drive video URL.');
-        embedUrlInput.reportValidity();
-        return;
-      }
-      embedUrlInput.setCustomValidity('');
-      video.pause();
-      video.hidden = true;
-      videoEmbed.hidden = false;
-      videoEmbed.innerHTML = '<iframe src="' + embedSrc + '" allow="autoplay; fullscreen" allowfullscreen title="Team 12 Project Video"></iframe>';
-    });
-    embedUrlInput.addEventListener('input', function () {
-      embedUrlInput.setCustomValidity('');
-    });
-  }
 })();
